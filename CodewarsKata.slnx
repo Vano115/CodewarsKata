@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CodewarsKata/CodewarsKata.csproj" />
+  <Project Path="Kata.Tests/Kata.Tests.csproj" Id="5d839c27-7b08-4e4d-b312-38a2ad1f092a" />
+</Solution>
